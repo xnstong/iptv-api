@@ -1,15 +1,35 @@
 🕘️更新时间,#genre#
-2026-12-08 07:49:19,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
+2026-12-10 08:49:12,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
+CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
+CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
+CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
+CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
+CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
+安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
+重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
+东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
+广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
+海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
+吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
+内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
+宁夏卫视,http://go.kdsvip.top/ysp/nxws$订阅源
+青海卫视,http://go.kdsvip.top/ysp/qhws$订阅源
+山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
+三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
+天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
+西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 
 ☘️湖北频道,#genre#
 
@@ -17,15 +37,13 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3&token=512df05ba47edb46400575c93e179adb7981226d414516400ed1d382cb126adc517715d4ccd3a2276bf3c7b72d52f58905225cf0b1cc461b7888443f$订阅源
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3&token=512df05ba47edb46400575c93e179adb7981226d414516400ed1d382cb126adc517715d4ccd3a2276bf3c7b72d52f58905225cf0b1cc461b7888443f$订阅源
 明珠台,http://php.jdshipin.com:8880/smt.php?id=pearl_twn$订阅源
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw$订阅源
-凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
-凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
-凤凰中文,http://cc.123.rr.kg/163189/fhzw$订阅源
-凤凰中文,http://cc.123.rr.kg/163189/fhzw$订阅源
-凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
-凤凰资讯,http://cc.123.rr.kg/163189/fhzx$订阅源
+凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
+凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk2$订阅源
 凤凰卫视,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
@@ -43,9 +61,8 @@ NewTV动作电影,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/46000008
 黑莓电影,https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8$订阅源
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
+天映经典,http://php.jdshipin.com:8880/smt.php?id=Celestial2$订阅源
 天映经典,https://epg.pw/stream/cb817875cf26eb683af274dd8cdf7f559a71353d9565c32447c8d98894bc8095.ctv$订阅源
-天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8$订阅源
-天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8$订阅源
 无线星河,http://php.jdshipin.com/smt.php?id=Xinhe$订阅源
 龙祥电影,https://epg.pw/stream/2b3cd7837810fc1db41fef2ff391b68aecffb09d57febe61d20bde39187865e7.m3u8$订阅源
 东森洋片,https://epg.pw/stream/3c88da979f696eed7a0c30ab17d5f29bfe41bcfb61d702b66af059ca81d61d18.m3u8$订阅源
